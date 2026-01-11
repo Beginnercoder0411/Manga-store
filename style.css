@@ -1,0 +1,1599 @@
+@import url('https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap');
+
+
+:root {
+  --primary-color:#ddd0c8;
+  --secondary-color: #323232; 
+  --font: "Trade Winds", system-ui;
+--font-two: "The Last Shuriken", system-ui;
+}
+
+
+*,
+*::before,
+*::after{
+
+    position: relative;
+    box-sizing: border-box;
+}
+
+
+html,body{
+    padding: 0;
+    margin: 0;
+     overflow-x: hidden;
+}
+
+
+body {
+  font-size: 1.125rem;
+  font-weight: 300;
+  font-family: var(--font);
+  letter-spacing: 4px;
+background-color: #111;
+text-shadow: 2px 2px red;
+
+}
+
+
+
+
+
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+h1,
+h2,
+h3 {
+   font-weight: 400;
+  margin-top: 0;
+text-align: center;
+}
+
+
+
+
+h4{
+  margin-top: 150px;
+}
+
+
+h2 {
+  font-size: 400;
+ margin-top: 25px;
+
+}
+
+
+
+
+
+p {
+  letter-spacing: 2px;
+  line-height: 45px;
+  font-size: 16px;
+
+}
+
+a {
+    display: inline-block;
+  color: #fff;
+}
+
+a:hover,
+a:focus {
+  opacity: 0.8;
+}
+
+strong {
+  font-weight: 700;
+}
+
+/*Logo subtitle*/
+.subtitle {
+  font-weight: 700;
+color: #FDFBD4;
+  font-size: 1rem;
+bottom: 45px;
+left: 17%;
+}
+
+.site-title {
+  font-weight: 700;
+  font-size: 3em;
+color: #fff;
+
+}
+
+
+#nav-logo{
+  height: 120px;
+  transform: translateX(15%);
+}
+
+
+ul{
+  list-style: none;
+ 
+}
+
+/*======Typography=======*/
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.container-flex {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+
+
+.container-main {
+  display: flex;
+flex-direction: column;
+text-align: center;
+scale: .8;
+
+
+}
+
+
+
+
+
+
+
+.container-main a{
+  color: red;
+  text-decoration: none;
+}
+
+
+strong {
+  font-size: 1.5em;
+  top: 20px;
+
+}
+
+
+header {
+  height: 150px;
+ padding: .5em 0;
+ margin-bottom: -700px;
+text-align: center;
+ z-index: 1;
+ border-bottom: 1px solid red;
+}
+
+
+
+footer {
+  border-top: 1px solid red;
+  text-align: center;
+  overflow: hidden;
+  padding: 1em 0;
+  line-height: 45px;
+  z-index: 1;
+ 
+}
+
+
+footer p{
+  font-size: 0.6em;
+}
+
+
+header,
+footer{
+  color: #FDFBD4;
+  background-color: #000000;
+}
+
+
+/*===Nav===*/
+nav ul {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+margin-top: 10px;
+  margin-left: 2.5em;
+  left: 20px;
+
+}
+
+nav a {
+  color: #fff;
+  font-weight: 700;
+  padding: 0.25em;
+  text-decoration: none;
+  font-size: 15px;
+  top: 30px;
+}
+
+nav a:hover,
+nav a:focus {
+  color: rgb(148, 1, 1);
+}
+
+
+.not-found{
+text-align: center;
+font-size: 3rem;
+font-weight: 600;
+top: 50px;
+}
+
+
+
+
+
+
+/*Book section*/
+.book-section{
+transform: perspective(1000px);
+height: 800px;
+}
+
+
+.book-gallery{
+ justify-self: center;
+width: 160px;
+height: 200px;
+position: absolute;
+top: 350px;
+left: calc(50% -80px);
+transform-style: preserve-3d;
+animation: spin360 20s linear infinite;
+}
+
+
+@keyframes spin360{
+  from{
+    transform:  perspective(1000px) rotateX(-16deg) rotateY(0deg);
+  }
+  to{
+    transform:  perspective(1000px) rotateX(-16deg) rotateY(360deg);
+  }
+}
+
+
+
+#mazinger{
+  left: 75%;
+  bottom: 300px;
+  scale: .6;
+}
+
+
+.book-section-heading{
+  font-size: 4rem;
+  margin-bottom: 200px;
+  color: #fff;
+}
+
+
+
+
+.book-item-image {
+  display: block;
+  position: absolute;
+  inset: 0;
+height: 190px;
+width: 130px;
+object-fit: fill;
+ top: 10px;
+border-radius: 5px;
+ transform-origin: center center;
+transform: rotateY(calc((360 / 14) * (var(--index) - 1) * 1deg)) translateZ(300px);
+}
+
+
+
+
+.book-item-image:hover{
+  scale: 1.2;
+  transition: scale 0.3s;
+}
+
+
+
+.book-item-image:nth-child(1)  { transform: rotateY(0deg) translateZ(350px); }
+.book-item-image:nth-child(2)  { transform: rotateY(25.714deg) translateZ(350px); }
+.book-item-image:nth-child(3)  { transform: rotateY(51.428deg) translateZ(350px); }
+.book-item-image:nth-child(4)  { transform: rotateY(77.142deg) translateZ(350px); }
+.book-item-image:nth-child(5)  { transform: rotateY(102.856deg) translateZ(350px); }
+.book-item-image:nth-child(6)  { transform: rotateY(128.57deg) translateZ(350px); }
+.book-item-image:nth-child(7)  { transform: rotateY(154.284deg) translateZ(350px); }
+.book-item-image:nth-child(8)  { transform: rotateY(180deg) translateZ(350px); }
+.book-item-image:nth-child(9)  { transform: rotateY(205.714deg) translateZ(350px); }
+.book-item-image:nth-child(10) { transform: rotateY(231.428deg) translateZ(350px); }
+.book-item-image:nth-child(11) { transform: rotateY(257.142deg) translateZ(350px); }
+.book-item-image:nth-child(12) { transform: rotateY(282.856deg) translateZ(350px); }
+.book-item-image:nth-child(13) { transform: rotateY(308.57deg) translateZ(350px); }
+.book-item-image:nth-child(14) { transform: rotateY(334.284deg) translateZ(350px); }
+
+
+
+.book-gallery:hover {
+    animation-play-state: paused;
+
+}
+
+
+
+/*Hero Section*/
+.hero-section{
+height: 600px;
+width: 100vw;
+
+ border: 4px solid #800020;
+ border-radius: 10px;
+ justify-self: center;
+ align-self: center;
+ border-style: inset outset outset inset ;
+ box-shadow: 1px 1px 10px 15px inset rosybrown;
+ background: url(/japan.avif);
+ background-repeat: no-repeat;
+ background-size: cover;
+bottom: 400px;
+
+}
+
+
+#hero-image{
+  scale: .9;
+  position: absolute;
+  top: 37%;
+ z-index: 1;
+ 
+
+}
+
+
+
+.hero-header,
+.hero-body{
+  top: 110px;
+  left: 15%;
+  z-index: 1;
+text-decoration: underline;
+}
+
+
+.hero-header{
+  font-size: 4rem;
+  width: 80%;
+  color: red;
+
+}
+
+
+
+
+
+.hero-body{
+  font-size: 2.5rem;
+ color: #fff;
+  left: 25%;
+}
+
+
+
+
+/*About us*/
+.about-section{
+  top: 450px;
+
+}
+
+
+
+
+
+.about-heading{
+    color: red;
+  top: 35px;
+left: 0;
+  font-size: 5rem;
+ 
+}
+
+
+.about-heading::first-letter{
+font-size: 18rem;
+}
+
+
+.about-section p{
+    font-size: 1.5rem;
+  margin-top: 100px;
+  color: #fff;
+
+}
+
+
+#about-girl-anime{
+    scale: .5;
+  position: absolute;
+bottom: 130%;
+margin-bottom: 5px;
+}
+
+
+
+
+/*Catagory*/
+.catagory-section{
+position: absolute;
+width: 1200px;
+top: 3300px;
+transform: translateX(-10%);
+}
+
+
+
+#dog{
+ height: 150px;
+ bottom: 150px;
+ left: 10%;
+}
+
+.catagory-body{
+  display: flex;
+margin: 3em auto;
+gap: 1em;
+width: 95%;
+overflow-x: auto;
+overflow-y: hidden;
+anchor-name: --catagory-body;
+scroll-snap-type: x mandatory;
+scroll-marker-group: after;
+right: 2%;
+}
+
+
+.catagory-body:hover .catagory-title{
+  opacity: 1;
+ transition: opacity 1s;
+}
+
+
+
+.catagory-body::scroll-marker-group{
+  display: flex;
+  justify-content: center;
+  gap: .5em;
+}
+
+.catagory-image::scroll-marker{
+content: ' ';
+height: 1em;
+width: 1em;
+background-color: darkred;
+border-radius: 50%;
+}
+
+.catagory-body a{
+  display: block;
+  scroll-snap-align: start;
+  flex:  0 0 15em;
+height: 20em;
+padding: 1em;
+border-radius: .5em;
+opacity: 0.7;
+ 
+}
+
+
+.catagory-body a:hover{
+  opacity: 1;
+  transition: opacity 0.5s;
+}
+
+
+
+
+.catagory-image{
+  aspect-ratio: .7;
+  width: 300px;
+  border-radius: 2px;
+  border: 2px solid #fff;
+   scroll-snap-align: start;
+    scale: .8;
+}
+
+
+
+
+.catagory-title{
+    font-family: "Rubik Dirt", system-ui;
+  position: absolute;
+    top: 50%;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  font-size: 2rem;
+  color: red;
+  text-shadow: 2px 1px 0 lightpink;
+  z-index: 1;
+  opacity: 0;
+  
+}
+
+
+.catagory-body::-webkit-scrollbar{
+  display: none;
+}
+
+.catagory-body::scroll-button(right), .catagory-body::scroll-button(left){
+  content: '→';
+  border: none;
+  background-color: darkred;
+  font-size: 3rem;
+  color: #fff;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  padding-bottom: .1em;
+  cursor: pointer;
+  position: fixed;
+  position-anchor: --catagory-body;
+  position-area: right center;
+
+}
+
+
+.catagory-body::scroll-button(left){
+  content: '←';
+  position-area: left center;
+ 
+}
+
+.catagory-body::scroll-button(right):disabled, .catagory-body::scroll-button(left):disabled{
+  opacity: 0.5;
+  cursor: auto;
+}
+
+.catagory-header{
+color: #fff;
+font-size: 6rem;
+top: 100px;
+}
+
+
+
+
+/*Cart*/
+body.cart-open .grocery-heading {
+  font-size: 50px;
+}
+
+body.cart-open main {
+  margin-right: 400px; /* push content over */
+  bottom: 400px;
+}
+
+
+
+body.cart-open .hero-section {
+  bottom: 150px;
+  scale: .6;
+
+ 
+}
+
+body.cart-open .about-heading{
+  left: 60%;
+}
+
+body.cart-open .about-section {
+  scale: 0.8;
+  margin-right: 400px;
+transform: translateY(-450px);
+left: 10%;
+
+}
+
+
+body.cart-open .about-body{
+  left: 10%;
+  width: 700px;
+}
+
+
+body.cart-open #about-girl-anime{
+  left: 58%;
+  top: 300px;
+}
+
+
+body.cart-open .about-heading::first-letter{
+  visibility: hidden;
+}
+
+
+
+body.cart-open .shopping-grid {
+display: grid;
+  grid-template-columns: 250px 250px 1fr;
+grid-auto-flow: dense;
+  gap: 8.2rem;
+  justify-self: center;
+  scale: 0.6;
+
+}
+
+body.cart-open .shopping-section{
+   transform: translateY(-55%);
+}
+
+body.cart-open .book-heading{
+scale: .9
+}
+
+
+body.cart-open .book-section{
+transform: translateY(200px);
+}
+
+
+body.cart-open #mazinger{
+ left: 35%;
+ transform: translateY(60%);
+}
+
+
+body.cart-open .catagory-section {
+transform: translateY(-450px);
+width: 115%;
+}
+
+
+
+body.cart-open .catagory-body{
+scale: .7;
+}
+
+
+
+body.cart-open .catagory-header{
+  font-size: 3rem;
+}
+
+
+
+body.cart-open nav ul {
+  display: none;
+}
+
+body.cart-open .book-gallery {
+scale: .8;
+}
+
+
+body.cart-open #dog{
+  left: 40%;
+  top: 10px;
+}
+
+
+body.cart-open #anime-dance{
+  left: 37%;
+transform: translateY(55%);
+}
+
+
+#anime-dance{
+  display: block;
+}
+
+body.cart-open .membership-h1-heading {
+  font-size: 2.5rem;
+  margin-right: 200px; /* push content over */
+  left: 15%;
+    bottom: 200px;
+}
+
+body.cart-open .memberships {
+  display: grid;
+  grid-template-columns: 200px 200px;
+  row-gap: 400px;
+  margin-right: 200px; /* push content over */
+  scale: .7;
+  left: 5%;
+  bottom: 260px;
+  margin-bottom: -1200px;
+
+}
+
+
+
+
+body.cart-open .membership-tier-silver,
+body.cart-open .membership-tier-gold,
+body.cart-open .membership-tier-free,
+body.cart-open .membership-tier-bronze {
+  background-color: transparent;
+  border: none;
+}
+
+
+body.cart-open .membership-image{
+  scale: .7;
+row-gap: 100px;
+}
+
+
+
+.add-cart {
+  font-size: 20px;
+  font-weight: 700;
+  background-color: #470012;
+  color: #eee;
+  border: 1px solid #fff;
+  border-radius: 5px;
+ padding: 10px;
+  bottom: 50px;
+  width: 150px;
+  justify-self: center;
+  z-index: 999;
+}
+
+
+
+
+.add-cart-membership {
+  font-size: 15px;
+  font-weight: 600;
+  background-color: rgb(0, 43, 0);
+  color: #eee;
+  border: 1px solid #fff;
+  border-radius: 5px;
+ padding: 10px;
+top: 30px;
+  width: 150px;
+  justify-self: center;
+  z-index: 999;
+}
+
+
+
+.cart-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  min-height: 100vh;
+
+}
+
+.cartTab {
+  width: 400px;
+  min-height: 500px;
+  background-color: #470012;
+  color: #eee;
+  position: fixed;
+  inset: 0 -400px 0 auto;
+  display: grid;
+  grid-template-rows: 70px 1fr 5px;
+  transition: 0.5s;
+  z-index: 999;
+  overflow: auto;
+}
+
+.cartTab h1 {
+  padding: 20px;
+  margin: 0;
+  font-weight: 300;
+}
+
+.cartTab.active {
+  right: 0;
+}
+
+.cartTab .btn {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: auto; /* <-- pushes it to bottom */
+}
+
+.checkOut {
+  font-size: 18px;
+  height: 65px;
+}
+
+.close {
+  font-size: 20px;
+  height: 65px;
+}
+
+.cartTab .btn .checkOut {
+  width: 200px;
+  background-color: #323232;
+  border: 2px solid #fff;
+  font-weight: 500;
+  cursor: pointer;
+  color: #fff;
+}
+
+.cartTab.cartTab.active {
+  right: 0;
+}
+
+.cartTab .btn .close {
+  background-color: red;
+  color: #fff;
+}
+
+.cartTab .listCart .item img {
+    
+  aspect-ratio: 1;
+  scale: 0.4;
+}
+
+.cartTab .listCart .cart-item {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr 100px;
+text-align: center;
+  align-items: center;
+}
+
+.listCart .quantity input {
+  display: inline-block;
+  width: 30px;
+  height: 20px;
+  background: #eee;
+  color: #353432;
+  cursor: pointer;
+  right: 5%;
+}
+
+.cart-total {
+  position: absolute;
+  margin: auto;
+  margin-left: 10px;
+  bottom: 0;
+  margin-bottom: 85px;
+  z-index: 1000;
+}
+
+.listCart .item:nth-child(even) {
+  background-color: rgba(238, 238, 238, 0.0666666667);
+}
+
+.listCart .quantity input:nth-child(2) {
+  background-color: transparent;
+  color: #eee;
+  scale: 0.9;
+}
+
+.listCart {
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+  overflow: auto;
+}
+
+.listCart::-webkit-scrollbar {
+  width: 0;
+}
+
+.btn-danger {
+  border-radius: 2%;
+  background-color: crimson;
+  color: #fff;
+}
+
+.item-price,
+.item-name {
+  font-size: 12px;
+  width: 100px;
+}
+
+.cart-item img {
+  width: 100px;
+  height: auto;
+  object-fit: cover;
+scale: 0.6;
+}
+
+.cart-footer {
+bottom: 52px;
+  margin-top: auto; /* <-- pushes it to bottom */
+}
+
+.cart-icon{
+  top: 30px;
+
+}
+
+#icon-cart{
+  background-color: transparent;
+  border: none;
+  scale: 2;
+}
+
+
+
+
+
+/*Shopping items*/
+.book-heading {
+  text-align: center;
+bottom: 70px;
+font-size: 70px;
+  letter-spacing: 5px;
+  color: #800020;
+  text-shadow: 2px 2px 1px #fff;
+}
+
+
+
+
+.shopping-section{
+ margin-top: 140rem;
+
+}
+
+
+#anime-dance{
+  height: 200px;
+  bottom: 250px;
+  right: 5%;
+}
+
+.shopping-grid {
+  display: grid;
+grid-template-columns: repeat(4, minmax(350px, 1fr) );
+ grid-auto-flow: dense;
+max-height: 500px;
+gap: 6rem;
+   justify-self: center;
+  overflow-y: scroll;
+overflow-x: hidden;
+anchor-name: --shopping-grid;
+scroll-snap-type: y mandatory;
+scroll-marker-group: after;
+}
+
+
+
+.shopping-grid::-webkit-scrollbar{
+  display: none;
+}
+
+
+
+
+.shopping-grid::scroll-button(down), .shopping-grid::scroll-button(up){
+  content: '↓';
+  border: none;
+  background-color: darkred;
+  font-size: 2rem;
+  color: #fff;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  padding-bottom: .1em;
+  cursor: pointer;
+  position: fixed;
+  position-anchor: --shopping-grid;
+  position-area: down center;
+
+}
+
+
+.shopping-grid::scroll-button(up){
+  content: '↑';
+  position-area: top center;
+
+}
+
+
+.shopping-items::scroll-marker:target-current {
+  background: #333; /* Active marker color */
+}
+
+
+.shopping-items {
+  display: grid;
+  grid-template-rows: 100px 1fr 100px;
+  padding: 0.8em;
+border-radius: 0.25rem;
+  max-width: 350px;
+  height: 500px;
+  width: 350px;
+      scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+
+#fairytale{
+  height: 270px;
+}
+
+
+.shopping-grid h3 {
+  color: #fff;
+}
+
+.shopping-item-image {
+-o-object-fit: fill;
+  object-fit: fill;
+  height: 250px;
+  width: 170px;
+  border: 2px solid #fff;
+  justify-self: center;
+    top: 10px;
+    scale: .9;
+}
+
+.shopping-item-description {
+  font-size: 1.2rem;
+  margin-top: 200px;
+  width: 80%;
+  left: 10%;
+  color: #fff;
+  text-align: center;
+  line-height: 25px;
+}
+
+.shopping-item-price {
+  font-size: 1.2rem;
+  text-align: center;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #fff;
+transform: translateY(-70%);
+ 
+}
+
+
+/**Memberships*/
+.membership-box{
+  top: 330px;
+}
+
+
+
+
+.memberships {
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  gap: 15rem;
+  justify-self: center;
+  margin-top: 200px;
+  right: 4%;
+  scale: 0.7;
+}
+
+.membership-h1-heading {
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: -150px;
+  font-size: 3.5em;
+  color: #FFFDD0;
+  
+}
+
+
+
+
+
+.membership-description,
+.membership-price{
+  top: 10px;
+
+}
+
+
+#shopping-member-gold,
+#shopping-member-silver,
+#shopping-member-bronze,
+#shopping-member-free{
+margin-top: 450px;
+left: 20%;
+font-size: 2rem;
+}
+
+
+
+
+#shopping-member-gold{
+  color: #FFD700;
+}
+
+
+#shopping-member-silver{
+  color: #C0C0C0;
+}
+
+
+#shopping-member-bronze{
+  color: #CD7F32;
+}
+
+
+#shopping-member-free{
+  color: #fff;
+}
+
+
+
+
+
+.members {
+height: 450px;
+width: 250px;
+  padding: 30px;
+  bottom: 30px;
+  left: 12%;
+  background-color: #323232;
+  
+}
+
+
+#sakura{
+ left: 5%;
+}
+
+
+.mems{
+   background-color: rgb(0, 51, 0); 
+
+}
+
+.mems,
+#shopping-price,
+.shopping-member{
+  left: 11%;
+
+}
+
+
+
+
+
+@media (min-width:1100px ){
+/*Hero Section*/
+#hero-image{
+  scale: .9;
+  position: absolute;
+  top: 26%;
+ z-index: 1;
+ 
+
+}
+
+
+.hero-header{
+  font-size: 6rem;
+  width: 60%;
+  left: 25%;
+}
+
+
+.hero-body{
+  bottom: 30px;
+}
+
+
+.about-section{
+  margin-top: 100px;
+}
+
+#about-girl-anime{
+    scale: .7;
+  position: absolute;
+bottom: 63%;
+right: 23%;
+margin-bottom: 5px;
+}
+
+
+.about-heading::first-letter{
+  font-size: 25rem;
+}
+
+.catagory-section{
+ margin-top: 300px;
+}
+
+
+
+
+ .hero-header{
+  font-size: 4rem;
+  width: 60%;
+left: 35%;
+}
+
+
+.hero-body{
+  font-size: 1.4rem;
+transform: translateY(-45%) translateX(-10%);
+}
+
+
+#hero-image{
+top: 37%;
+left: 0;
+} 
+
+.shopping-grid{
+grid-template-columns: 250px 250px 250px 1fr;
+column-gap: 2rem;
+}
+
+
+}
+
+
+
+
+
+@media (min-width:700px) and (max-width:1099px){
+
+header{
+  margin-bottom: -1000px;
+}
+
+
+.subtitle{
+font-size: .7rem;
+}
+
+
+.hero-header,
+.hero-body{
+z-index: 2;
+padding-left: 1rem;
+}
+
+.hero-header{
+font-size: 3.5rem;
+padding-left: 6rem;
+}
+
+.hero-body{
+font-size: 2rem;
+padding-right: 4rem;
+
+}
+
+
+#hero-image{
+  padding-right: 3rem;
+  transform: translateY(3%) translateX(-8%);
+
+}
+
+ .memberships {
+  grid-template-columns: repeat(3, 250px);
+  row-gap: 30rem;
+ padding: 2rem;
+bottom: 150px;
+scale: .6;
+}
+
+
+
+.shopping-section{
+  top: 100px;
+}
+
+
+.shopping-item-price {
+  bottom: 55px;
+ 
+}
+
+
+.shopping-grid{
+grid-template-columns: 300px 300px 300px;
+column-gap: 2rem;
+
+}
+
+#dog{
+left: 40%;
+top: 20px;
+}
+
+
+#anime-dance{
+left: 35%;
+transform: translateY(80%);
+}
+
+
+#mazinger{
+ left: 35%;
+transform: translateY(80%);
+}
+
+
+
+
+.catagory-section{
+padding-right: 8rem;
+}
+
+.catagory-body{
+  width: 800px;
+}
+
+
+.catagory-image{
+  scale: .7;
+}
+
+.catagory-title{
+  opacity: 1;
+ transition: opacity 1s;
+}
+
+
+.about-heading{
+transform: translateX(-15%);
+}
+
+.about-section{
+transform: translateX(10%);
+}
+
+
+
+
+.about-heading::first-letter{
+font-size: 14rem;
+}
+
+
+.about-body{
+  right:10%
+}
+
+
+
+#about-girl-anime{
+    scale: .43;
+  position: absolute;
+bottom: 57%;
+right: 59%;
+margin-bottom: 5px;
+}
+
+
+.book-gallery:active {
+    animation-play-state: paused;
+
+}
+
+
+
+.mems,
+#shopping-price,
+.shopping-member{
+ top: 10px;
+
+}
+
+
+
+}
+
+
+
+@media (max-width: 699px) {
+  .container-flex {
+    flex-direction: column;
+  }
+
+
+
+
+  .subtitle{
+    left: 1%;
+  }
+
+
+#nav-logo{
+  left: 37%;
+}
+
+  nav ul {
+    flex-direction: column;
+    
+  }
+  nav li {
+
+ bottom: 100px;
+    margin: 0.5em 0;
+  transform: translateX(-2%);
+  }
+
+
+  nav a{
+        width: 100%;
+     padding: .8rem; 
+   }
+
+  .subtitle{
+    bottom: 40px;
+  }
+
+#hero-image{
+  display: none;
+}
+
+
+.cartTab {
+  width: 650px;
+inset: 0 -650px 0 auto;
+    overflow: auto;
+}
+
+
+.cartTab .btn {
+  grid-template-columns: 1fr auto;
+  margin-top: auto; /* <-- pushes it to bottom */
+}
+
+
+.cart-total {
+  position: absolute;
+  margin: auto;
+  margin-left: 30px;
+  bottom: 0;
+  margin-bottom: 85px;
+  z-index: 1000;
+}
+
+
+body.cart-open .container-main{
+  visibility: hidden;
+}
+
+
+
+
+.hero-header{
+left: 12%;
+}
+
+
+.hero-body{
+  left: 1%;
+  transform: translateY(-70%);
+}
+
+
+
+#mazinger,
+#about-girl-anime,
+#dog,
+#anime-dance{
+  display: none;
+}
+
+
+.about-heading::first-letter{
+  visibility: hidden;
+}
+
+/*Book section*/
+.book-section{
+transform: none;
+
+}
+
+
+.book-gallery{
+display: grid;
+grid-template-columns: repeat(3, 200px);
+row-gap: 5rem;
+animation: none;
+transform: translateX(-125%) translateY(-180%);
+
+}
+
+
+.book-gallery,
+.book-item-image{
+  position: relative;
+}
+
+
+
+.book-item-image:nth-child(n)  { 
+  transform: rotateY(0deg) translateZ(0px); 
+}
+
+
+
+
+.about-section{
+ margin-top: 300px;
+}
+
+.about-heading{
+right: 15%;
+}
+
+
+#about-girl-anime{
+  display: none;
+}
+
+
+
+.catagory-section{
+transform: translateY(80%) translateX(-25%);
+}
+
+
+.catagory-header{
+  font-size: 4rem;
+right: 2%;
+}
+
+
+.catagory-body{
+  width: 25%;
+
+}
+
+
+.catagory-body::scroll-marker-group{
+  display: none;
+}
+
+
+
+.shopping-section{
+bottom: 350px;
+}
+
+.shopping-grid{
+  grid-template-columns: repeat(2, 300px);
+right: 5%;
+}
+
+
+.memberships{
+    grid-template-columns: 300px;
+    row-gap: 40rem;
+    scale: .8;
+    transform: translateY(-10%) translateX(-12%);
+    margin-bottom: -700px;
+}
+
+#dog,
+#anime-dance,
+#mazinger{
+  display: none;
+}
+
+
+
+.book-item-image:active{
+scale: 0;
+}
+
+
+
+}
+

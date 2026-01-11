@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "image": "/bigo.jpg",
+        "price": "$19.99",
+        "quantity": 1
+    },
+
+
+       {
+        "id": 2,
+        "image": "/db.png",
+        "price": "$55.99",
+        "quantity": 1
+    },
+
+
+           {
+        "id": 2,
+        "image": "/db.png",
+        "price": "$55.99",
+        "quantity": 1
+    },
+
+
+
+
+]
